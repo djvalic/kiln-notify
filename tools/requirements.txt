@@ -1,0 +1,13 @@
+# Apprise and what it needs, vendored as pure Python into python/
+# (tools/vendor.sh). PyYAML from its source archive: its wheels are compiled.
+apprise==2.0.1
+requests==2.34.2
+urllib3==2.8.0
+idna==3.20
+charset-normalizer==3.5.2
+certifi==2026.10.19
+requests-oauthlib==2.0.0
+oauthlib==4.0.0
+markdown==3.11.2
+click==8.5.0
+pyyaml==6.0.3
