@@ -29,17 +29,23 @@ own Apprise (`python/`) and a Moonraker component
 
 ## Install
 
-Over SSH on the printer:
+On the printer's touch screen: **Settings > Plugins**, then **Install**
+next to **Notifications**. Or in the console (Fluidd or HelixScreen):
+
+    INSTALL_PLUGIN NAME=notify ENABLE=1
+
+That clones it into `/data/ad5x/plugins/notify` and switches it on;
+Klipper and Moonraker restart by themselves (Kiln OS v0.0.7 or newer).
+Updates: Fluidd > Settings > Software Updates, the screen's **Update**
+button, or `UPDATE_PLUGIN NAME=notify`. Removing it: the screen's
+**Remove**, or `REMOVE_PLUGIN NAME=notify`.
+
+On Kiln OS v0.0.6, by hand over SSH:
 
     cd /data/ad5x/plugins
     su klipper -s /bin/sh -c 'git clone https://github.com/djvalic/kiln-notify.git notify'
 
-Then in the console (Fluidd or HelixScreen):
-
-    ENABLE_PLUGIN NAME=notify
-
-and reboot once (Moonraker loads the plugin's part at its start). Fluidd
-then lists **kiln-notify** under Settings > Software Updates.
+then `ENABLE_PLUGIN NAME=notify` and reboot once.
 
 ## Set up
 
